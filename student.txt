@@ -1,3 +1,5 @@
+Student Registration and Profile Management
+
 Student Name: Victoria Chishi
 Student ID: 101
 Department: Computer Science Engineering

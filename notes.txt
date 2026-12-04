@@ -1,0 +1,7 @@
+Project Development Notes
+
+1. Student registration module
+2. Company and job posting module
+3. Placement application module
+4. Eligibility verification
+5. Application status tracking
