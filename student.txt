@@ -1,5 +1,5 @@
-Student Name: Victoria
+Student Name: Victoria Chishi
 Student ID: 101
-Department: Computer Science
+Department: Computer Science Engineering
 CGPA: 8.2
 Eligibility Status: Eligible
