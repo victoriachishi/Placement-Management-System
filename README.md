@@ -1,6 +1,6 @@
 # Placement Management System
 
-A software system designed to manage college placement activities.
+A company-focused system for managing job postings and recruitment.
 
 Modules:
 1. Student Registration
