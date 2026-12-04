@@ -5,3 +5,5 @@ CGPA: 8.2
 Eligibility Status: Eligible
 Email: victoria@example.com
 Phone: 9862123456
+Skills: Java, Python
+Graduation Year: 2029
