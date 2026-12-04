@@ -2,3 +2,7 @@ Company Name: ABC Technologies
 Job Role: Software Developer
 Package: 6 LPA
 Location: Bangalore
+Job Description: Software development and testing
+Required Skills: Java, SQL, Problem 
+Job Type: Full-time
+Application Deadline: 30 April 2027

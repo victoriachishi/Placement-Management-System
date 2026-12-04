@@ -1,6 +1,9 @@
 # Placement Management System
 
+
 A student-focused system for managing profiles and academic records.
+
+A company-focused system for managing job postings and recruitment.
 
 Modules:
 1. Student Registration
