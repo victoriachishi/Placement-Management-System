@@ -2,4 +2,4 @@ Student Name: Victoria
 Student ID: 101
 Department: Computer Science
 CGPA: 8.2
-Eligibility Status: Pending
+Eligibility Status: Eligible
