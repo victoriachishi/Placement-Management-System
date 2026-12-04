@@ -3,3 +3,5 @@ Student ID: 101
 Department: Computer Science Engineering
 CGPA: 8.2
 Eligibility Status: Eligible
+Email: victoria@example.com
+Phone: 9862123456
