@@ -2,3 +2,5 @@ Application ID: P101
 Student ID: 101
 Company: ABC Technologies
 Application Status: Applied
+Eligibility Check: CGPA must be 7.0 or above
+Validation Result: Pending
