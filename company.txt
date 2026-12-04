@@ -1,6 +1,0 @@
-Company and Job Posting Management
-
-Company ID: 101
-Company Name: ABC Technologies
-Job Role: Software Developer
-Required CGPA: 7.0
